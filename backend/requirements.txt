@@ -1,0 +1,29 @@
+
+# API and application
+fastapi
+uvicorn[standard]
+python-multipart
+
+# LangGraph and LangChain
+langgraph
+langchain
+langchain-core
+langchain-groq
+
+# PostgreSQL and persistence
+sqlalchemy
+asyncpg
+psycopg[binary,pool]
+langgraph-checkpoint-postgres
+
+# Configuration and validation
+pydantic
+pydantic-settings
+python-dotenv
+
+# HTTP requests
+httpx
+
+# Utilities
+tenacity
+orjson
